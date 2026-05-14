@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Play+ | Tu Cine en Casa Gratis</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap');
+        
+        body {
+            font-family: 'Poppins', sans-serif;
+            background-color: #0f172a;
+            color: #f8fafc;
+        }
+
+        .hero-gradient {
+            background: linear-gradient(135deg, #1e293b 0%, #0f172a 100%);
+        }
+
+        .glass-card {
+            background: rgba(30, 41, 59, 0.7);
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+        }
+
+        .btn-primary {
+            background: linear-gradient(90deg, #3b82f6 0%, #2563eb 100%);
+            transition: all 0.3s ease;
+        }
+
+        .btn-primary:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 10px 15px -3px rgba(37, 99, 235, 0.4);
+        }
+
+        .telegram-btn {
+            background-color: #0088cc;
+            transition: all 0.3s ease;
+        }
+
+        .telegram-btn:hover {
+            background-color: #0077b5;
+            transform: translateY(-2px);
+        }
+
+        .feature-icon {
+            background: linear-gradient(135deg, rgba(59, 130, 246, 0.1) 0%, rgba(37, 99, 235, 0.2) 100%);
+        }
+    </style>
+</head>
+<body class="antialiased">
+
+    <!-- Navbar -->
+    <nav class="fixed w-full z-50 glass-card px-6 py-4">
+        <div class="max-w-7xl mx-auto flex justify-between items-center">
+            <div class="flex items-center space-x-2">
+                <div class="bg-blue-600 p-2 rounded-lg">
+                    <i class="fas fa-play text-white text-xl"></i>
+                </div>
+                <span class="text-2xl font-bold tracking-tighter text-white">Play<span class="text-blue-500">+</span></span>
+            </div>
+            <div class="hidden md:flex space-x-8 font-medium">
+                <a href="#inicio" class="hover:text-blue-400 transition">Inicio</a>
+                <a href="#caracteristicas" class="hover:text-blue-400 transition">Características</a>
+                <a href="#descargar" class="hover:text-blue-400 transition text-blue-500 font-bold">Descargar</a>
+            </div>
+            <a href="https://t.me/cineplaymax" target="_blank" class="md:hidden text-2xl text-blue-400">
+                <i class="fab fa-telegram"></i>
+            </a>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="inicio" class="relative pt-32 pb-20 px-6 hero-gradient overflow-hidden">
+        <div class="max-w-7xl mx-auto flex flex-col md:flex-row items-center">
+            <div class="md:w-1/2 text-center md:text-left z-10">
+                <h1 class="text-5xl md:text-7xl font-bold mb-6 leading-tight">
+                    Todo el cine en <br><span class="text-blue-500 text-6xl md:text-8xl">tus manos.</span>
+                </h1>
+                <p class="text-lg text-gray-400 mb-10 max-w-lg mx-auto md:mx-0">
+                    Disfruta de los últimos estrenos, series populares y canales en vivo totalmente gratis. Sin suscripciones, sin límites.
+                </p>
+                <div class="flex flex-col sm:flex-row space-y-4 sm:space-y-0 sm:space-x-4 justify-center md:justify-start">
+                    <a href="https://huggingface.co/datasets/tntprojects/playmaxapp/resolve/main/Play%2B_6.0.apk" class="btn-primary px-8 py-4 rounded-full font-bold text-lg flex items-center justify-center">
+                        <i class="fab fa-android mr-3 text-2xl"></i>
+                        Descargar APK v6.0
+                    </a>
+                    <a href="https://t.me/cineplaymax" target="_blank" class="telegram-btn px-8 py-4 rounded-full font-bold text-lg flex items-center justify-center">
+                        <i class="fab fa-telegram-plane mr-3 text-2xl"></i>
+                        Unirse al Canal
+                    </a>
+                </div>
+            </div>
+            <div class="md:w-1/2 mt-16 md:mt-0 flex justify-center relative">
+                <!-- Mockup decorativo simple -->
+                <div class="relative w-64 h-[500px] bg-gray-900 border-[8px] border-gray-800 rounded-[3rem] shadow-2xl overflow-hidden">
+                    <div class="absolute top-0 w-full h-full bg-cover bg-center" style="background-image: url('https://images.unsplash.com/photo-1536440136628-849c177e76a1?auto=format&fit=crop&q=80&w=400'); opacity: 0.6;"></div>
+                    <div class="absolute bottom-0 w-full p-6 bg-gradient-to-t from-black to-transparent">
+                        <div class="w-12 h-12 bg-blue-600 rounded-full flex items-center justify-center mb-4">
+                            <i class="fas fa-play text-xs"></i>
+                        </div>
+                        <div class="h-4 w-3/4 bg-white/20 rounded mb-2"></div>
+                        <div class="h-4 w-1/2 bg-white/10 rounded"></div>
+                    </div>
+                </div>
+                <!-- Decoración -->
+                <div class="absolute -top-10 -right-10 w-40 h-40 bg-blue-600/20 blur-3xl rounded-full"></div>
+                <div class="absolute -bottom-10 -left-10 w-40 h-40 bg-purple-600/20 blur-3xl rounded-full"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features -->
+    <section id="caracteristicas" class="py-20 px-6 bg-slate-900">
+        <div class="max-w-7xl mx-auto text-center">
+            <h2 class="text-3xl md:text-4xl font-bold mb-16">¿Por qué elegir <span class="text-blue-500">Play+</span>?</h2>
+            
+            <div class="grid md:grid-cols-3 gap-8">
+                <!-- Feature 1 -->
+                <div class="glass-card p-8 rounded-3xl">
+                    <div class="feature-icon w-16 h-16 rounded-2xl flex items-center justify-center mx-auto mb-6">
+                        <i class="fas fa-film text-blue-500 text-2xl"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-4">Catálogo Infinito</h3>
+                    <p class="text-gray-400">Miles de películas y series actualizadas diariamente en alta definición y con múltiples servidores.</p>
+                </div>
+
+                <!-- Feature 2 -->
+                <div class="glass-card p-8 rounded-3xl">
+                    <div class="feature-icon w-16 h-16 rounded-2xl flex items-center justify-center mx-auto mb-6">
+                        <i class="fas fa-bolt text-blue-500 text-2xl"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-4">Streaming Rápido</h3>
+                    <p class="text-gray-400">Optimizado para conexiones móviles. Carga rápida y sin interrupciones molestas durante la reproducción.</p>
+                </div>
+
+                <!-- Feature 3 -->
+                <div class="glass-card p-8 rounded-3xl">
+                    <div class="feature-icon w-16 h-16 rounded-2xl flex items-center justify-center mx-auto mb-6">
+                        <i class="fas fa-tv text-blue-500 text-2xl"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-4">Soporte Chromecast</h3>
+                    <p class="text-xl text-gray-400">Transmite tu contenido favorito directamente a tu Smart TV con un solo toque desde la aplicación.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Download Section -->
+    <section id="descargar" class="py-20 px-6 text-center">
+        <div class="max-w-4xl mx-auto glass-card p-12 rounded-[3rem] border-2 border-blue-500/30">
+            <h2 class="text-4xl font-bold mb-6">¿Listo para empezar?</h2>
+            <p class="text-xl text-gray-400 mb-10">Descarga la versión más reciente de Play+ y únete a nuestra comunidad en Telegram para novedades.</p>
+            
+            <div class="flex flex-col items-center space-y-6">
+                <a href="https://huggingface.co/datasets/tntprojects/playmaxapp/resolve/main/Play%2B_6.0.apk" class="btn-primary w-full max-w-sm py-5 rounded-2xl font-bold text-xl flex items-center justify-center">
+                    <i class="fas fa-download mr-3"></i>
+                    Descargar Play+ v6.0
+                </a>
+                
+                <div class="flex items-center space-x-2 text-sm text-gray-500">
+                    <i class="fas fa-shield-alt text-green-500"></i>
+                    <span>Archivo verificado libre de virus</span>
+                    <span class="mx-2">•</span>
+                    <span>Android 5.0+</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="py-12 px-6 border-t border-gray-800">
+        <div class="max-w-7xl mx-auto flex flex-col md:flex-row justify-between items-center">
+            <div class="flex items-center space-x-2 mb-6 md:mb-0">
+                <span class="text-xl font-bold tracking-tighter text-white">Play<span class="text-blue-500">+</span></span>
+                <span class="text-gray-600 text-sm ml-4">© 2024 Todos los derechos reservados.</span>
+            </div>
+            
+            <div class="flex space-x-6 text-2xl">
+                <a href="https://t.me/cineplaymax" target="_blank" class="text-gray-400 hover:text-blue-400 transition">
+                    <i class="fab fa-telegram"></i>
+                </a>
+                <a href="#" class="text-gray-400 hover:text-white transition">
+                    <i class="fab fa-android"></i>
+                </a>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Smooth scroll para los enlaces de navegación
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                document.querySelector(this.getAttribute('href')).scrollIntoView({
+                    behavior: 'smooth'
+                });
+            });
+        });
+    </script>
+</body>
+</html>
